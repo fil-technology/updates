@@ -1,0 +1,54 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Kited</title>
+        <sparkle:bundleIdentifier>technology.fil.kited</sparkle:bundleIdentifier>
+        <item>
+            <title>0.4.0-beta.6</title>
+            <pubDate>Wed, 30 Dec 2026 09:49:39 +0200</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.4.0-beta.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Kited 0.4.0 beta 6
+
+The first beta that others can try. Tell your Mac what you want, by voice or in writing, and Kited does it. It understands you on this Mac. There is no cloud AI in it and no account.
+
+## What it does
+- Opens, switches, hides and quits apps, and arranges a window.
+- Opens folders and files, and selects files by their place in the list: "Open the first file", "Select the first three files".
+- In a web page: opens addresses, searches, scrolls, zooms and goes back.
+- Presses a button you name, or shows you where it is without touching it.
+- Makes a note, copies and pastes, presses shortcuts, calculates.
+- Stops at once: say or type "Stop", or press ⌃⌥Esc.
+- Opens with ⌃, (Control and comma): tap to type, hold to talk. You can choose another shortcut, or none, in Settings.
+- Asks before it deletes, buys, calls, cancels, blocks or installs. Your voice alone does not agree to that. In a post, an email or a message it stops before the last button, which is yours to press.
+- Guides you through the first steps in one window, over your other windows. When macOS has to reopen Kited for a permission, it goes on at the same page. Settings › General › Setup › Replay shows every step again and how each one stands.
+- Updates itself: a new version is fetched, checked and put in when you quit Kited or have been away for a while. Nothing goes in while a task runs. You can turn this off in Settings and press Update yourself.
+
+## What to know
+- Kited does not know voices apart. Asked by voice to quit an app, or to close a window or a tab, it waits for a press of the button or ⌘Return, because somebody else may have said it and there may be unsaved work. Typed requests go through at once. Apps without work of yours in them, such as Calculator, Weather or Music, close without a press. The app's own question about unsaved work always stays yours to answer. Not every app asks one: a half-filled web page, for example, can be lost.
+- It still misunderstands. In our last test with 240 unfamiliar requests about two of three were done right, and about one of 25 led to something that was not asked for. Watch it with things that matter.
+- "All except", "not the first" and follow-ups about lists go wrong more often than plain requests.
+- Speech was tested with computer voices only, so far. If it hears you badly, type.
+- When you turn it on: answers from the web come from a few public sources, not from the whole web, and often it finds nothing. What it knows by itself can be wrong; the line under an answer says whether it was checked.
+- Say the whole name of a button: "Click Next page", not "Click next". With only a part of the name it often finds nothing.
+- The microphone closes when the Mac locks or sleeps, and opens again only when you open it.
+- When a question appears while you are still speaking, that sentence does not count as the answer. Say it again once you see the question.
+- Looking up answers online is off until you turn it on. The first steps ask you once, an answer that needs it has a button for it, and it is in Settings, under Privacy & Safety. The check for updates has its own switch and is on.
+- On web pages and in mail and chat apps it asks about every button it does not know. That is often more than needed, and it is on purpose.
+- The interface is in English. Russian, Ukrainian and Hebrew requests are understood less well.
+- It needs macOS 27, Apple silicon and Apple Intelligence turned on, and your permission to control apps.
+- A beta ends only when a newer version is ready on your Mac, never without one, and never before a week, or at least a day for a security update. New requests then wait for the update; Stop, Settings, help and your data go on working. If the update does not start within about a minute, Kited says so and works again, and you can try again or download the new version yourself. After two failed tries the beta stays open.
+- Not in this version: memory, saved routines, calendar entries, reminders, music control, text messages, screen recording, and editing text in place.
+- The camera is switched off at first. It has been tried very little; you can switch it on in Settings, under Privacy & Safety › Permissions.
+- Something wrong? Settings › Help & Feedback. You see everything before you send it.
+]]></description>
+            <enclosure url="https://github.com/fil-technology/Kited-releases/releases/download/v0.4.0-beta.6/Kited-0.4.0-beta.6.zip" length="10360402" type="application/octet-stream" sparkle:edSignature="mosXdRyTxpwk8jTyzmAYZZG+a6Y8ZSG1O9poORZCuHcKaIzk2na7slJWeJHsQsCk34HnC8IpuEJHWDspR7emDA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: guRFstMar8p6oGnnzEpDsYQh1G3lNMFPW2fyZwgGfFZUDIPosvyG7wQNw1ddvDsjKYXmsy720i9WRuG3PDKlCA==
+length: 5606
+-->
