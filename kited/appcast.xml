@@ -7,6 +7,71 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Kited</title>
         <sparkle:bundleIdentifier>technology.fil.kited</sparkle:bundleIdentifier>
         <item>
+            <title>0.4.0-beta.11</title>
+            <pubDate>Sat, 02 Jan 2027 19:33:27 +0200</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.4.0-beta.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Kited 0.4.0 beta 11
+
+A beta for testing. Tell your Mac what you want, by voice or in writing, and Kited does it. It understands you on this Mac. There is no cloud AI in it and no account.
+
+## New in this version
+- A new look for answers. An answer grows out of the bar as one shape and goes back into it. Running apps come with their real icons, results stand large, and pages come with their address and date. Where an answer comes from stands at its top; the button Sources lists the pages.
+- Answers and results leave by themselves when there was time to read them. They stay while you point at them, scroll or use them, and questions and problems wait for you. Settings › General › Advanced › Keep answers open lets you choose how long. Show Last Answer in Kited's menu brings the last one back for a while; for that it is kept in memory only.
+- Asked about itself, such as "Can you see my screen?", Kited answers from what is really allowed and switched on now. Such a question switches nothing on. Questions about this Mac and its running apps are answered here too.
+- "Record my screen" opens the recording controls of macOS. Kited records nothing itself.
+- Repaired: a shortcut Kited pressed could leave ⌘ held, so that your next clicks acted as ⌘-clicks. Keys and buttons are now let go in every case. If you hold such a key yourself, Kited waits a moment before its shortcut.
+- Repaired: a click just beside the resting bar now reaches the window below it, and menus in Settings open wherever you press them.
+- Repaired: a shortcut you record in Settings is stored. Ordinary combinations such as ⌥K, ⌃K or ⇧⌘K were refused before, with one grey line. If one cannot be used, the old one stays and Kited says why. A possible conflict is a small sign beside the shortcut, and Restore Default and Clear Shortcut are in its menu.
+- Repaired: switches and choices in Settings react to VoiceOver and Voice Control.
+- Repaired: in the Finder, "Move the selected file to the Trash" asked the same question again and again, a file such as Budget.numbers was not found as "Budget", and a single file could not be put into a new folder. If a name fits several files, Kited asks which one.
+- Looking something up tells the sources less: not the language you speak, and a source cannot send your question on to a stranger's page.
+- What Kited hears while an answer is open and may not be meant for it is set aside. It shows "Not for me?" and does nothing until you press Ask Kited.
+- It finds the window for choosing a file under any of its names, and buttons that lie behind "Create" or "+".
+- Everything in Kited can be used with the keyboard alone, also when "Keyboard navigation" of macOS is off: Tab, the arrow keys, Return, Space and Esc. A ring shows where you are. Hold ⌘ to see the keys.
+- ⌃⇧K takes the keyboard to what Kited shows, such as a question or a result. What appears by itself never takes it from the app you write in. You can change or clear this shortcut in Settings › General › Shortcuts.
+- Return never agrees to deleting or anything else that cannot be taken back. Press the button, use Space on it, or the keys it names.
+- Messages in the bar are as small as their words. Empty lines and spare room are gone.
+- The privacy text in Settings › About is more exact, and speaks only of what this version has.
+
+## What it does
+- Opens, switches, hides and quits apps, and arranges a window.
+- Opens folders and files, and selects files by their place in the list: "Open the first file", "Select the first three files".
+- In a web page: opens addresses, searches, scrolls, zooms and goes back.
+- Presses a button you name, or shows you where it is without touching it.
+- Makes a note, copies and pastes, presses shortcuts, calculates.
+- Stops at once: say or type "Stop", or press ⌃⌥Esc.
+- Opens with ⌃, (Control and comma): tap to type, hold to talk. You can choose another shortcut, or none, in Settings.
+- Asks before it deletes, buys, calls, cancels, blocks or installs. Your voice alone does not agree to that. In a post, an email or a message it stops before the last button, which is yours to press.
+- Guides you through the first steps in one window, over your other windows. When macOS has to reopen Kited for a permission, it goes on at the same page. Settings › General › Setup › Replay shows every step again and how each one stands.
+- Updates itself: a new version is fetched, checked and put in when you quit Kited or have been away for a while. Nothing goes in while a task runs. You can turn this off in Settings and press Update yourself.
+
+## What to know
+- **macOS 26 is still being tried out.** Kited was tested on macOS 27, on one Mac. No test on a real Mac with macOS 26 is finished yet. If something fails there, Settings › Help & Feedback › Test Report helps us.
+- Kited does not know voices apart. Asked by voice to quit an app, or to close a window or a tab, it waits for a press of the button or ⌘Return, because somebody else may have said it and there may be unsaved work. Typed requests go through at once. Apps without work of yours in them, such as Calculator, Weather or Music, close without a press. The app's own question about unsaved work always stays yours to answer. Not every app asks one: a half-filled web page, for example, can be lost.
+- It still misunderstands. In our last large test, on 29 December 2026 with an earlier version and 240 unfamiliar requests, about two of three were understood right, and about one of 25 would have led to something that was not asked for. Watch it with things that matter.
+- "All except", "not the first" and follow-ups about lists go wrong more often than plain requests.
+- Speech was tested with computer voices only, so far. If it hears you badly, type.
+- When you turn it on: answers from the web come from a few public sources, not from the whole web, and often it finds nothing. What it knows by itself can be wrong; the line at the top of an answer says whether it was checked. "On this Mac" means that it was not.
+- Say the whole name of a button: "Click Next page", not "Click next". With only a part of the name it often finds nothing.
+- The microphone closes when the Mac locks or sleeps, and opens again only when you open it.
+- When a question appears while you are still speaking, that sentence does not count as the answer. Say it again once you see the question.
+- Looking up answers online is off until you turn it on. The first steps ask you once, an answer that needs it has a button for it, and it is in Settings, under Privacy & Safety. The check for updates has its own switch and is on.
+- On web pages and in mail and chat apps it asks about every button it does not know. That is often more than needed, and it is on purpose.
+- The interface is in English. Russian, Ukrainian and Hebrew requests are understood less well.
+- It needs macOS 26 or later, Apple silicon and your permission to control apps. Without Apple Intelligence plain commands such as "Open Safari" work; answers and longer tasks don't.
+- A beta ends only when a newer version is ready on your Mac, never without one, and never before a week, or at least a day for a security update. New requests then wait for the update; Stop, Settings, help and your data go on working. If the update does not start within about a minute, Kited says so and works again, and you can try again or download the new version yourself. After two failed tries the beta stays open.
+- Not in this version: memory, saved routines, calendar entries, reminders, music control, text messages, a screen recorder of its own, editing text in place, and moving or copying files to a folder you name.
+- In the Finder window in front, Kited can use the Finder's own commands: make a folder, give one item a new name, duplicate, put chosen items into a new folder, drag one item onto a folder you can see, and put chosen items into the Trash. For the Trash it asks first and shows every name and the folder. It never empties the Trash. The Finder's Edit menu can take the last step back.
+- The camera is switched off at first. Describing what it sees needs macOS 27. It has been tried very little; you can switch it on in Settings, under Privacy & Safety › Permissions.
+- Something wrong? Settings › Help & Feedback. You see everything before you send it.
+]]></description>
+            <enclosure url="https://github.com/fil-technology/Kited-releases/releases/download/v0.4.0-beta.11/Kited-0.4.0-beta.11.zip" length="14926674" type="application/octet-stream" sparkle:edSignature="uoOnYUYZwO7kLe04AU1BnNjHWQidQbi9z792XFIQv0lMNfJJ82nXVv2EomVK946REKwd4YKaooWYKXG1FIuMBQ=="/>
+        </item>
+        <item>
             <title>0.4.0-beta.8</title>
             <pubDate>Wed, 30 Dec 2026 11:58:21 +0200</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -101,6 +166,6 @@ The first beta that others can try. Tell your Mac what you want, by voice or in 
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: +AILf0T6PiYVB2AKjhvWTAkCwHS5L1H53WpZKJ0jNzmJ9iRGJxyymwd6qA2Mr1780imtEB2i5DeQKCLvv4NjDg==
-length: 11442
+edSignature: h7twkISN9Uc8TtT+EfE1gS5FufSWYVbqk/b4lsvspbjTWXusfIQ3WRlY4xc437HUJXc1IbpnJ5A6v+ig89HLCg==
+length: 20658
 -->
